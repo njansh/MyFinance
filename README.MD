@@ -4,7 +4,7 @@ A full-stack personal finance management system developed to apply and consolida
 
 ![Java](https://img.shields.io/badge/Java-17-orange.svg)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3-brightgreen.svg)
-![Next.js](https://img.shields.io/badge/Next.js-14-black.svg)
+![Next.js](https://img.shields.io/badge/Next.js-16-black.svg)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue.svg)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-Async-FF6600.svg)
 ![Coverage](https://img.shields.io/badge/Coverage-98%25-success.svg)
