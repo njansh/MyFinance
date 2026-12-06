@@ -82,3 +82,14 @@ npm run dev
 ---
 
 Developed by [Nadson Jhony](https://www.linkedin.com/in/nadson-jhony-a8721b19a/) | [GitHub](https://github.com/njansh)
+
+## Screenshots
+
+### Swagger UI
+![Swagger UI](docs/screenshots/myfinance-swagger.png)
+
+### Frontend — tela de login
+![Frontend](docs/screenshots/myfinance-frontend.png)
+
+### Cobertura de testes (JaCoCo)
+![Cobertura JaCoCo](docs/screenshots/myfinance-cobertura.png)
