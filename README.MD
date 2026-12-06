@@ -7,7 +7,7 @@ A full-stack personal finance management system developed to apply and consolida
 ![Next.js](https://img.shields.io/badge/Next.js-14-black.svg)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue.svg)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-Async-FF6600.svg)
-![Coverage](https://img.shields.io/badge/Coverage-95.2%25-success.svg)
+![Coverage](https://img.shields.io/badge/Coverage-98%25-success.svg)
 
 ## About the Project
 
@@ -35,12 +35,12 @@ The backend was structured to be resilient and highly testable, isolating busine
 
 * **Backend:** Java 17, Spring Boot 3.3, Spring Security, Spring Data JPA, Hibernate Envers.
 * **Database, Cache & Infra:** PostgreSQL, Flyway (Migrations), Redis, RabbitMQ, Docker.
-* **Frontend:** Next.js 14 (App Router), React, Tailwind CSS.
+* **Frontend:** Next.js 16 (App Router), React 19, Tailwind CSS.
 * **Testing & Quality:** JUnit 5, Mockito, ArchUnit, JaCoCo.
 
 ## Quality and Testing
 
-The project was developed with a strong emphasis on reliability, achieving **95.2% test coverage** in the backend (verified via JaCoCo).
+The project was developed with a strong emphasis on reliability, achieving **98% instruction coverage (99.2% line coverage)** in the backend (verified via JaCoCo).
 
 * Almost total coverage in the Domain and Use Case layers.
 * Automated architectural boundary checks using **ArchUnit**.
