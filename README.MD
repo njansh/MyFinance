@@ -91,5 +91,8 @@ Developed by [Nadson Jhony](https://www.linkedin.com/in/nadson-jhony-a8721b19a/)
 ### Frontend — tela de login
 ![Frontend](docs/screenshots/myfinance-frontend.png)
 
+### Dashboard — área logada
+![Dashboard](docs/screenshots/myfinance-dashboard.png)
+
 ### Cobertura de testes (JaCoCo)
 ![Cobertura JaCoCo](docs/screenshots/myfinance-cobertura.png)
